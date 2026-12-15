@@ -32,3 +32,11 @@ Successfully simulated an automatic fan control system using Wokwi.
 👩‍💻 Project Type
 
 Mini Project | Embedded Systems | IoT
+## 🎥 Project Demonstration
+
+The project was simulated using Wokwi.
+
+- At 25°C – Fan OFF
+- At 35°C – Fan ON
+
+Screen recording demonstrates the working of the Project.
