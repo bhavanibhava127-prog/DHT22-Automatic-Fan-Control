@@ -40,3 +40,6 @@ The project was simulated using Wokwi.
 - At 35°C – Fan ON
 
 Screen recording demonstrates the working of the Project.
+## 🔗 Wokwi Simulation
+
+[Click here to view and run the project](https://wokwi.com/projects/483464830021740545)
